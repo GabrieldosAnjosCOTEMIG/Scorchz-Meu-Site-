@@ -1,0 +1,1022 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+input {
+    border: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.first-header {
+    display: flex;
+    background-color: #3B3B3B;
+    width: 100%;
+    height: 13vh;
+    align-items: center;
+    position: relative;
+}
+
+#header-logo {
+    width: 125px;
+    height: 125px;
+}
+
+#header-title {
+    font-family: "Kavoon", serif;
+    color: #FF8000;
+    font-size: 50px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    height: 40%;
+    width: 810px;
+    position: absolute;
+    right: 0;
+    margin: 35px;
+    border-radius: 10px;
+}
+
+#search-icon {
+    width: 5%;
+    height: 80%;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.search-placeholder {
+    width: 90%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.search-placeholder input {
+    width: 100%;
+    height: 100%;
+    outline: none;
+    font-size: 24px;
+}
+
+::placeholder {
+    font-size: 24px;  
+}
+
+#search-filter {
+    width: 6%;
+    height: 85%;
+    margin-right: 15px;
+}
+
+.menu-header-container {
+    width: 100%;
+    height: 5vh;
+    background-color: #FFAE2C;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.menu-header-content {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    margin-left: 2.5%;
+}
+
+.menu-itens {
+    font-size: 26px;
+    font-weight: 700;
+    text-decoration: underline;
+    margin-right: 100px;
+    letter-spacing: 0.5px;
+}
+
+#login-button {
+    background-color: #313131;
+    width: 10%;
+    height: 75%;
+    position: absolute;
+    right: 0;
+    margin-right: 15px;
+    border-radius: 10px;
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+#login-button a {
+    color: #FF8000;
+}
+
+.home-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+
+.product-island-container {
+    width: 90%;
+    height: fit-content;
+    margin-top: 25vh;
+    
+}
+
+#product-island {
+    width: 100%;
+    height: 45vh;
+    background-color: #f4f4f4;
+    border-radius: 15px;
+    display: grid;
+    grid-template-rows: 15% 85%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    margin-bottom: 15vh;
+    position: relative;
+    z-index: 1;
+}
+
+#product-island h2 {
+    margin-left: 20px;
+    grid-column: span 5;
+}
+
+.products {
+    width: 75%;
+    height: 90%;
+    background-color: white;
+    margin-left: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: transform 0.3s ease;
+}
+
+.products:hover {
+    transform: scale(1.1);
+}
+
+.products span {
+    color: #0000FF;
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+.products h3 {
+    margin-top: 10px;
+}
+
+
+#product-image1 {
+    background: url(SiteImages/image\ 1.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image2 {
+    background: url(SiteImages/image\ 2.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image3 {
+    background: url(SiteImages/image\ 3.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image4 {
+    background: url(SiteImages/image\ 4.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image5 {
+    background: url(SiteImages/image\ 5.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image6 {
+    background: url(SiteImages/image\ 6.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image7 {
+    background: url(SiteImages/image\ 7.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image8 {
+    background: url(SiteImages/image\ 10.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image9 {
+    background: url(SiteImages/image\ 9.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image10 {
+    background: url(SiteImages/image\ 8.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image12 {
+    background: url(SiteImages/image\ 12.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image13 {
+    background: url(SiteImages/image\ 13.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image14 {
+    background: url(SiteImages/image\ 14.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image15 {
+    background: url(SiteImages/image\ 15.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#product-image16 {
+    background: url(SiteImages/image\ 16.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#bandeirinha1 {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+}
+
+#bandeirinha2 {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: -1;
+}
+
+.products h6 {
+    font-weight: 500;
+    color: #DA6363;
+    text-decoration: line-through;
+}
+
+#product-price {
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+
+#product-price h6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#product-island-special {
+    width: 100%;
+    height: 45vh;
+    background-image: url(SiteImages/image\ 11.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 15px;
+    display: grid;
+    grid-template-rows: 15% 85%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    margin-bottom: 15vh;
+    position: relative;
+    z-index: 1;
+}
+
+#product-island-special h2 {
+    color: white;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 30px;
+    margin-left: 20px;
+    grid-column: span 5;
+}
+
+#category-island {
+    width: 100%;
+    height: 45vh;
+    background-color: #f4f4f4;
+    border-radius: 15px;
+    display: grid;
+    grid-template-rows: 15% 85%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    position: relative;
+    margin-bottom: 10vh;
+    z-index: 1;
+}
+
+#category-island h2 {
+    font-size: 30px;
+    margin-left: 20px;
+    grid-column: span 5;
+}
+
+.categories {
+    width: 75%;
+    height: 90%;
+    background-color: white;
+    margin-left: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: transform 0.3s ease;
+}
+
+.categories:hover {
+    transform: scale(1.1);
+}
+
+.categories h3 {
+    font-size: 40px;
+    margin-top: 27.5px;
+}
+
+#category-image1 {
+    background: url(SiteImages/image\ 17.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 10px;
+}
+
+#category-image2 {
+    background: url(SiteImages/image\ 18.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 10px;
+}
+
+#category-image3 {
+    background: url(SiteImages/image\ 19.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 10px;
+}
+
+#category-image4 {
+    background: url(SiteImages/image\ 20.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 10px;
+}
+
+#category-image5 {
+    background: url(SiteImages/image\ 21.png);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 10px;
+}
+
+#footer-debris {
+    background: url(SiteDebris/image\ 22.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 65vh;
+    position: absolute;
+    bottom: 0;
+    z-index: -11;
+}
+
+.general-footer {
+    width: 100%;
+    height: 60vh;
+    background-color: #212121;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.general-footer h2 {
+    font-size: 32px;
+}
+
+.general-footer hr {
+    border-color: #FAC38B;
+}
+
+.elements-container {
+    display: flex;
+    justify-content: center;
+
+}
+
+.container-footer-element {
+    width: fit-content;
+    text-align: center;
+}
+
+.container-footer-center {
+    width: fit-content;
+    text-align: center;
+    margin-left: 15vh;
+    margin-right: 15vh;
+}
+
+#comunicacao-hr {
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.payment-pins-container {
+    width: 240px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#directs {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+#title-background {
+    width: 100%;
+    height: 40vh;
+    background-color: #161616;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutus-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+#aboutus-isle {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 20vh;
+}
+
+#aboutus-isle h2 {
+    font-style: italic;
+    letter-spacing: 0.8px;
+}
+
+#isle1-image {
+    margin-left: 25vh;
+}
+
+#aboutus-isle2 {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 20vh;
+    margin-bottom: 50vh;
+}
+
+#aboutus-isle2 h2 {
+    font-style: italic;
+    letter-spacing: 0.8px;
+}
+
+#isle2-image {
+    margin-right: 25vh;
+}
+
+.daysales-main {
+    width: 100%;
+    text-align: center;
+    margin-top: 10vh;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.daysales-container {
+    width: 80%;
+    height: fit-content;
+    display: grid;
+   justify-items: center;
+    grid-template-columns: 50% 50%;
+}
+
+.sale-border {
+    background-color: #f4f4f4;
+    width: 50%;
+    height: 45vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12.5px;
+    margin-top: 10vh;
+    margin-bottom: 5vh;
+}
+
+#sale-content span {
+    color: #0000FF;
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#sale-content h6 {
+    color: #DA6363;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+#sale-content h3 {
+    font-size: 28px;
+}
+
+#sale-image1 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 39.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image2 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 40.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image3 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 41.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image4 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 42.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image5 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 43.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image6 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/image\ 44.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-content {
+    width: 87.5%;
+    height: 87.5%;
+    background-color: white;
+    border-radius: 15px;
+}
+
+#title-daysales { grid-column: 1/3;}
+
+#sale-image7 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/23419A.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image8 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/1g.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image9 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/71njlYz6CQL._AC_UL450_SR450\,320_.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image10 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/cadeira_gamer_xperience_ultra_verde_base_girato_ria_1.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image11 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/file.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#sale-image12 {
+    width: 100%;
+    height: 225px;
+    background: url(SiteImages/1xg.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.combos-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.combo-island-container {
+    width: 90%;
+    height: fit-content;
+    margin-top: 25vh;
+}
+
+#combo-island {
+    width: 100%;
+    min-height: 45vh;
+    background-color: #f4f4f4;
+    border-radius: 15px;
+    display: grid;
+    grid-template-rows: 10% 82.5% auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    margin-bottom: 15vh;
+    position: relative;
+    z-index: 1;
+}
+
+#combo-island h2 {
+    margin-left: 20px;
+    grid-column: span 5;
+}
+
+#combo-price {
+    grid-column: span 5;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-right: 20px;
+    margin-bottom: 15px;
+    color: rgb(126, 29, 29);
+}
+
+#combo-image1 {
+    background: url(SiteImages/jogo_de_talheres_silver_16_pecas_33138_1_a727a1e4dc29f04b3d50b8334521a701.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image2 {
+    background: url(SiteImages/micro-ondas-lg-30-litros-limpa-facil-ms3043br_1008550_2.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image3 {
+    background: url(SiteImages/262595.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image4 {
+    background: url(SiteImages/luvas_de_silicone_para_lavar_louca_cinza_1567413927_2908_600x600.jpg);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image5 {
+    background: url(SiteImages/6055-317-1-G-1.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image6 {
+    background: url(SiteImages/file2.avif);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image7 {
+    background: url(SiteImages/4424533.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image8 {
+    background: url(SiteImages/3456346.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image9 {
+    background: url(SiteImages/6593d7a52d9b807b811e5925e20569ff61e86622beb51.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image10 {
+    background: url(SiteImages/paleta_de_sombras_neutrals_not_so_basic_12g_258_1_fd445158855ca76a860a6d4d0758568d.webp);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image11 {
+    background: url(https://www.sorpack.com.br/storage/empresas/14012344000125/produtos/Mi0bvlNtpwDNUE0zafXXcm1VNAmV8kRKnteyHXFB_principal.jpeg);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image12 {
+    background: url(https://www.comfort.com.br/images/h0nadbhvm6m4/4Xg5qeNE6UOuctGJ4AdfLl/c1520ce0832931cb0c811f9629063113/Q09OQzAyRlAucG5n/1800w-1800h/amaciante-concentrado-comfort-intense-puro-cuidado-packshot.jpg);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image13 {
+    background: url(https://cdn.awsli.com.br/800x800/2732/2732782/produto/263363238/sabao-em-po-aomo-lavagem-perfeita-800g-t5shzn32zv.jpg);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image14 {
+    background: url(https://www.lotshomeshop.com.br/arquivos/ids/167905-1000-1000/1.png.png?v=638754220441900000);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#combo-image15 {
+    background: url(https://zaffari.vtexassets.com/arquivos/ids/260655/1076619-00.jpg?v=638642543968870000);
+    width: 100%;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#login-debris1 {
+    background-color: #FF9500;
+}
+
+#login-debris2 {
+    background-color: #FF9500;
+    width: 60%;
+    justify-self: center;
+}
+
+#login-debris3 {
+    background-color: #FF9500;
+    width: 65%;
+    justify-self: center;
+}
+
+#login-debris1, #login-debris2, #login-debris3 {
+    grid-row: span 2;
+}
+
+.login-main {
+    display: grid;
+    width: 100%;
+    height: 100vh;
+    grid-template-columns: 27.5% 1.5% 1% 70%;
+    grid-template-rows: auto 1fr;
+}
+
+#login-title {
+    font-family: "League Spartan", sans-serif;
+    font-size: 120px;
+    justify-self: center;
+    margin-top: 20px;
+}
+
+#login-container {
+    width: 45%;
+    height: 80%;
+    background: linear-gradient(to top left, #FF6200, #EF7903, #FF9500);
+    justify-self: center;
+    align-self: center;
+    border-radius: 25px;
+    font-family: "League Spartan", sans-serif;
+    color: white;
+    text-align: center;
+    padding: 4% 0;
+}
+
+#login-container-title {
+    font-family: "Kdam Thmor Pro", sans-serif;
+    font-weight: 200;
+    font-size: 35px;
+    margin-bottom: 8vh;
+}
+
+#info {
+    text-align: left;
+    margin-bottom: 8vh;
+}
+
+#info h1 {
+    margin-left: 25px;
+}
+
+.login-info {
+    text-align: center;
+}
+
+.login-info input {
+    width: 90%;
+    height: 8vh;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+#back-button {
+    font-family: "Montserrat", sans-serif;
+    text-decoration: underline;
+    font-size: 60px;
+    font-weight: 600;
+    position: absolute;
+    letter-spacing: 1.5px;
+    top: 0;
+    left: 0;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+#back-button a {
+    color: white;
+    text-decoration: underline white;
+}
+
+
+
+
+
